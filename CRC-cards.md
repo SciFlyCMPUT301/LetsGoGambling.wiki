@@ -43,5 +43,6 @@
  WaitingList         
 | Responsibility| Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|  Manage entrants: add or remove entrants from the waiting list | Event.      |
+|  Enforce capacity constraints if set by the organizer          | Entrant     |
+|  Provide entrant data for lottery selection                    | Notification|
