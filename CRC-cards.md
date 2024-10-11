@@ -6,7 +6,7 @@
 | Manage profile: upload, update, or remove profile pictures;| Notification  |
 | update personal information                                | Role          |
 | Authenticate & identify: via device id                     | Event         |
-| Role management: assign and manage user roles              | QRScanner     |
+| Role management: assign and manage user roles              | QRCode System |
 
 
  Entrant(Subclass of User)           
@@ -26,7 +26,7 @@
 | Upload and manage event posters   | WaitingList  |
 | View and manage entrants on waiting lists|LotterySystem|
 | Initiate and monitor lottery drawings|Notification|
-| Send notifications to entrants|QRCode|
+| Send notifications to entrants|QRCode System|
 |                                |ImageManager|
 
  Admin           
@@ -35,7 +35,7 @@
 | Remove events, profiles, images, and hashed QR code data  | Event |
 | Enforce app policies by removing violating facilities  | User  |
 | Browse and manage all events, profiles, and images |ImageManager |
-|                                                    |QRCode|
+|                                                    |QRCode System|
 
  Event          
 | Responsibility| Collaborators |
@@ -53,43 +53,43 @@
 |  Enforce capacity constraints if set by the organizer          | Entrant     |
 |  Provide entrant data for lottery selection                    | Notification|
 
-Lottery System          
+LotterySystem          
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | Random Selection: Randomly select a specified number of entrants from the waiting list | WaitingList|
 | Configuration: Allow organizers to specify the number of participants to select.       | Event      |
 |                                                                                        | Entrant    |
 
-Notification System
+Notification
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | Notification Delivery: send notification to entrants                                                         |Entrant  |
 | Opt-Out Management: Allow entrants to opt out of receiving notifications                                     |Event    |
 | Notification Types: Handle different types of notifications (selection results, event updates, cancellations)|Organizer|
 
-QR code System
+QRCode System
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | QR Code Generation|Event               |
 | QR Code Scanning  |Entrant             |
 |                   |Organizer           |
-|                   |Firebase Integration|
+|                   |FirebaseIntegration|
 
 Profile
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 |Personal Information Management: Store entrant's personal information and allow to update|Entrant|
 |Profile Picture Handling: Upload, remove, and generate|ImageStorage|
-|Authentication:Identify entrants by their device|DeviceIdentificationSystem|
+|Authentication:Identify entrants by their device|DeviceIdentification|
 
-ImageStorage
+ImageManager
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | Image Management: Store, retrieve, update, and delete                   |Event  |
 | Administration: Allow administrators to remove images violating policies|Admin  |
 |                                                                         |Profile|
 
-DeviceIdentificationSystem
+DeviceIdentification
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | User Authentication: Identify entrants by their device without needing a username and password |Entrant|
@@ -102,8 +102,8 @@ FirebaseIntegration
 | Real-Time Updates |Entrant|
 | Security: Manage authentication and access control for data|Organizer|
 |     |Profile     |
-|     |QRCodeSystem|
-|     |ImageStorage|
+|     |QRScanner |
+|     |ImageManager|
 |     |FacilityProfile|
  
 FacilityProfile
