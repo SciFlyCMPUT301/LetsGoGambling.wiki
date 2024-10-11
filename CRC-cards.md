@@ -19,17 +19,23 @@
 |                                                  | Profile       |
 
 
- Organizer         
-| Responsibility| Collaborators |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+ Organizer (Subclass of User)        
+| Responsibility                    | Collaborators |
+| ----------------------------------| ------------- |
+| Create, update, and delete event  | Event         |
+| Upload and manage event posters   | WaitingList  |
+| View and manage entrants on waiting lists|LotterySystem|
+| Initiate and monitor lottery drawings|Notification|
+| Send notifications to entrants|QRCode|
+|                                |ImageManager|
 
  Admin           
 | Responsibility| Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Remove events, profiles, images, and hashed QR code data  | Event |
+| Enforce app policies by removing violating facilities  | User  |
+| Browse and manage all events, profiles, and images |ImageManager |
+|                                                    |QRCode|
 
  Event          
 | Responsibility| Collaborators |
