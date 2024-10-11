@@ -56,9 +56,9 @@
 Lottery System          
 | Responsibility | Collaborators |
 | ---------------| ------------- |
-| Random Selection: Randomly select a specified number of entrants from the waiting list | WaitingList |
-| Configuration: Allow organizers to specify the number of participants to select.       | Event       |
-|                                                                                        | Entrant     |
+| Random Selection: Randomly select a specified number of entrants from the waiting list | WaitingList|
+| Configuration: Allow organizers to specify the number of participants to select.       | Event      |
+|                                                                                        | Entrant    |
 
 Notification System
 | Responsibility | Collaborators |
@@ -82,6 +82,39 @@ Profile
 |Profile Picture Handling: Upload, remove, and generate|ImageStorage|
 |Authentication:Identify entrants by their device|DeviceIdentificationSystem|
 
+ImageStorage
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+| Image Management: Store, retrieve, update, and delete                   |Event  |
+| Administration: Allow administrators to remove images violating policies|Admin  |
+|                                                                         |Profile|
+
+DeviceIdentificationSystem
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+| User Authentication: Identify entrants by their device without needing a username and password |Entrant|
+|                                                                                                |Profile|
+
+FirebaseIntegration
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+| Data Storage |Event|
+| Real-Time Updates |Entrant|
+| Security: Manage authentication and access control for data|Organizer|
+|     |Profile     |
+|     |QRCodeSystem|
+|     |ImageStorage|
+|     |FacilityProfile|
+ 
+FacilityProfile
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+| Profile Management: Store and manage organizer's facility information and Update facility details as needed|Event|
+| Event Association: Associate events with the facility profile|Organizer|
+
+
+
+ 
          
 
 
