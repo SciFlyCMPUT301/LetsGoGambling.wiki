@@ -34,8 +34,11 @@
  Event          
 | Responsibility| Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| store event details:name, location,date,capacity  | Organizer     |
+| generate unique QR codes                          | WaitingList   |
+| send notifications to the entrants                | LotterySystem |
+|                                                   | Notification  |
+|                                                   | ImageManager  |
 
  WaitingList         
 | Responsibility| Collaborators |
