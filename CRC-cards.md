@@ -2,9 +2,9 @@
  User           
 | Responsibility                                             | Collaborators |
 | ---------------------------------------------------------- | ------------- |
-| store personal information:name, email.                    | Profile       |
+| store personal information:name, email.                    | User      |
 | Manage profile: upload, update, or remove profile pictures;| Notification  |
-| update personal information                                | Role          |
+| update personal information                                |          |
 | Authenticate & identify: via device id                     | Event         |
 | Role management: assign and manage user roles              | QRCode System |
 
@@ -16,7 +16,7 @@
 | receive notification of the lottery              | WaitingList   |
 | after selected to event: manage accept or decline| LotterySystem |
 |                                                  | Notification  |
-|                                                  | Profile       |
+|                                                  | User       |
 
 
  Organizer (Subclass of User)        
@@ -75,25 +75,19 @@ QRCode System
 |                   |Organizer           |
 |                   |FirebaseIntegration|
 
-Profile
-| Responsibility | Collaborators |
-| ---------------| ------------- |
-|Personal Information Management: Store entrant's personal information and allow to update|Entrant|
-|Profile Picture Handling: Upload, remove, and generate|ImageStorage|
-|Authentication:Identify entrants by their device|DeviceIdentification|
 
 ImageManager
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | Image Management: Store, retrieve, update, and delete                   |Event  |
 | Administration: Allow administrators to remove images violating policies|Admin  |
-|                                                                         |Profile|
+|                                                                         |User |
 
 DeviceIdentification
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | User Authentication: Identify entrants by their device without needing a username and password |Entrant|
-|                                                                                                |Profile|
+|                                                                                                |User|
 
 FirebaseIntegration
 | Responsibility | Collaborators |
@@ -101,7 +95,7 @@ FirebaseIntegration
 | Data Storage |Event|
 | Real-Time Updates |Entrant|
 | Security: Manage authentication and access control for data|Organizer|
-|     |Profile     |
+|     |User     |
 |     |QRScanner |
 |     |ImageManager|
 |     |FacilityProfile|
