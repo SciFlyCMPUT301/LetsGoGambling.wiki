@@ -1,15 +1,23 @@
 
  User           
-| Responsibility| Collaborators |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Responsibility                                             | Collaborators |
+| ---------------------------------------------------------- | ------------- |
+| store personal information:name, email.                    | Profile       |
+| Manage profile: upload, update, or remove profile pictures;| Notification  |
+| update personal information                                | Role          |
+| Authenticate & identify: via device id                     | Event         |
+| Role management: assign and manage user roles              | QRScanner     |
 
- Entrant           
-| Responsibility| Collaborators |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+
+ Entrant(Subclass of User)           
+| Responsibility                                   | Collaborators |
+| -------------------------------------------------| ------------- |
+|join/leave the event waiting list                 | Event         |
+| receive notification of the lottery              | WaitingList   |
+| after selected to event: manage accept or decline| LotterySystem |
+|                                                  | Notification  |
+|                                                  | Profile       |
+
 
  Organizer         
 | Responsibility| Collaborators |
