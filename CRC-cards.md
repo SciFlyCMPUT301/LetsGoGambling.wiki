@@ -4,12 +4,12 @@
 | ---------------------------------------------------------- | ------------- |
 | store personal information:name, email.                    | User      |
 | Manage profile: upload, update, or remove profile pictures;| Notification  |
-| update personal information                                |          |
+| update personal information                                | DeviceIdentification |
 | Authenticate & identify: via device id                     | Event         |
 | Role management: assign and manage user roles              | QRCode System |
 
 
- Entrant(Subclass of User)           
+ Entrant       
 | Responsibility                                   | Collaborators |
 | -------------------------------------------------| ------------- |
 | join/leave the event waiting list                | Event         |
@@ -19,7 +19,7 @@
 |                                                  | User       |
 
 
- Organizer (Subclass of User)        
+ Organizer       
 | Responsibility                    | Collaborators |
 | ----------------------------------| ------------- |
 | Create, update, and delete event  | Event         |
@@ -40,18 +40,19 @@
  Event          
 | Responsibility| Collaborators |
 | ------------- | ------------- |
-| store event details:name, location,date,capacity  | Organizer     |
+| store event details: name, location, date, capacity  | Organizer     |
 | generate unique QR codes                          | WaitingList   |
 | send notifications to the entrants                | LotterySystem |
-|                                                   | Notification  |
-|                                                   | ImageManager  |
+| create event image                                | Notification  |
+| list for organizer to view(chosen, cancelled, final joined entrants| ImageManager  |
 
  WaitingList         
 | Responsibility| Collaborators |
 | ------------- | ------------- |
-|  Manage entrants: add or remove entrants from the waiting list | Event.      |
+|  Organizers Manage entrants: add or remove entrants from the waiting list | Event.      |
 |  Enforce capacity constraints if set by the organizer          | Entrant     |
 |  Provide entrant data for lottery selection                    | Notification|
+|  Entrants can join and leave the waiting list                  |Organizer|
 
 LotterySystem          
 | Responsibility | Collaborators |
@@ -81,7 +82,8 @@ ImageManager
 | ---------------| ------------- |
 | Image Management: Store, retrieve, update, and delete                   |Event  |
 | Administration: Allow administrators to remove images violating policies|Admin  |
-|                                                                         |User |
+| upload, upload event image                                              |User |
+|                                                                         |Organizer|
 
 DeviceIdentification
 | Responsibility | Collaborators |
