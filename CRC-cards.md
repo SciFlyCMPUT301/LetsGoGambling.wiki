@@ -6,7 +6,7 @@
 | Manage profile: upload, update, or remove profile pictures | Notification  |
 | update personal information                                | DeviceIdentification |
 | Authenticate & identify: via device id                     | Event         |
-|               | QRCode System |
+| Role attribute              | QRCode System |
 
 
  Entrant       
