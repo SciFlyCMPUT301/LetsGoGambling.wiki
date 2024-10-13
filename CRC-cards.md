@@ -3,7 +3,7 @@
 | Responsibility                                             | Collaborators |
 | ---------------------------------------------------------- | ------------- |
 | store personal information:name, email.                    | User      |
-| Manage profile: upload, update, or remove profile pictures;| Notification  |
+| Manage profile: upload, update, or remove profile pictures | Notification  |
 | update personal information                                | DeviceIdentification |
 | Authenticate & identify: via device id                     | Event         |
 | Role management: assign and manage user roles              | QRCode System |
@@ -15,8 +15,9 @@
 | join/leave the event waiting list                | Event         |
 | receive notification of the lottery              | WaitingList   |
 | after selected to event: manage accept or decline| LotterySystem |
-|                                                  | Notification  |
-|                                                  | User       |
+| Opt out of receiving notifications               |Notification  |
+| View event details via QR code scanning          | User       |
+| Be warned before joining waiting lists that require geolocation||
 
 
  Organizer       
@@ -27,24 +28,25 @@
 | View and manage entrants on waiting lists|LotterySystem|
 | Initiate and monitor lottery drawings|Notification|
 | Send notifications to entrants|QRCode System|
-|                                |ImageManager|
+| viewing entrant locations         |ImageManager|
+| handling geolocation settings|
 
  Admin           
 | Responsibility| Collaborators |
 | ------------- | ------------- |
-| Remove events, profiles, images, and hashed QR code data  | Event |
+| Remove events, profiles and images |QRCode System|
+| manage hashed QR code data  | Event |
 | Enforce app policies by removing violating facilities  | User  |
 | Browse and manage all events, profiles, and images |ImageManager |
-|                                                    |QRCode System|
 
  Event          
 | Responsibility| Collaborators |
 | ------------- | ------------- |
-| store event details: name, location, date, capacity  | Organizer     |
+| store event details: name, location, date, capacity, geolocation requirement | Organizer     |
 | generate unique QR codes                          | WaitingList   |
 | send notifications to the entrants                | LotterySystem |
 | create event image                                | Notification  |
-| list for organizer to view(chosen, cancelled, final joined entrants| ImageManager  |
+| Provide entrant data for viewing and management   | ImageManager  |
 
  WaitingList         
 | Responsibility| Collaborators |
@@ -59,7 +61,7 @@ LotterySystem
 | ---------------| ------------- |
 | Random Selection: Randomly select a specified number of entrants from the waiting list | WaitingList|
 | Configuration: Allow organizers to specify the number of participants to select.       | Event      |
-|                                                                                        | Entrant    |
+| Re-select entrants when previously selected entrants decline or cancel                |Entrant    |
 
 Notification
 | Responsibility | Collaborators |
@@ -67,14 +69,15 @@ Notification
 | Notification Delivery: send notification to entrants                                                         |Entrant  |
 | Opt-Out Management: Allow entrants to opt out of receiving notifications                                     |Event    |
 | Notification Types: Handle different types of notifications (selection results, event updates, cancellations)|Organizer|
+| Sending notifications on behalf of organizers and admin| |
 
 QRCode System
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | QR Code Generation|Event               |
 | QR Code Scanning  |Entrant             |
-|                   |Organizer           |
-|                   |FirebaseIntegration|
+| Store hashed QR code data  |Organizer           |
+| Provide event access via QR code  |FirebaseIntegration|
 
 
 ImageManager
@@ -83,7 +86,7 @@ ImageManager
 | Image Management: Store, retrieve, update, and delete                   |Event  |
 | Administration: Allow administrators to remove images violating policies|Admin  |
 | upload, upload event image                                              |User |
-|                                                                         |Organizer|
+| generating default profile images based on profile name, collaborating with User |Organizer|
 
 DeviceIdentification
 | Responsibility | Collaborators |
@@ -107,6 +110,7 @@ FacilityProfile
 | ---------------| ------------- |
 | Profile Management: Store and manage organizer's facility information and Update facility details as needed|Event|
 | Event Association: Associate events with the facility profile|Organizer|
+
 
 
 
