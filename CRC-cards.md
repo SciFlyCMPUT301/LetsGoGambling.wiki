@@ -9,7 +9,7 @@
 | Role attribute[entrants, organizer or both]             | QRCode System |
 
 
- Entrant       
+ Entrant (subclass of user)     
 | Responsibility                                   | Collaborators |
 | -------------------------------------------------| ------------- |
 | join/leave the event waiting list                | Event         |
@@ -20,7 +20,7 @@
 | Be warned before joining waiting lists that require geolocation||
 
 
- Organizer       
+ Organizer (subclass of user)     
 | Responsibility                    | Collaborators |
 | ----------------------------------| ------------- |
 | Create, update, and delete event  | Event         |
