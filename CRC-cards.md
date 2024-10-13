@@ -6,7 +6,7 @@
 | Manage profile: upload, update, or remove profile pictures | Notification  |
 | update personal information                                | DeviceIdentification |
 | Authenticate & identify: via device id                     | Event         |
-| Role management: assign and manage user roles              | QRCode System |
+|               | QRCode System |
 
 
  Entrant       
@@ -30,6 +30,7 @@
 | Send notifications to entrants|QRCode System|
 | viewing entrant locations         |ImageManager|
 | handling geolocation settings|
+|Create and manage facility profile|
 
  Admin           
 | Responsibility| Collaborators |
@@ -47,6 +48,7 @@
 | send notifications to the entrants                | LotterySystem |
 | create event image                                | Notification  |
 | Provide entrant data for viewing and management   | ImageManager  |
+| geolocation requirement handling| |
 
  WaitingList         
 | Responsibility| Collaborators |
@@ -55,6 +57,7 @@
 |  Enforce capacity constraints if set by the organizer          | Entrant     |
 |  Provide entrant data for lottery selection                    | Notification|
 |  Entrants can join and leave the waiting list                  |Organizer|
+|  handling geolocation requirements |  |
 
 LotterySystem          
 | Responsibility | Collaborators |
@@ -62,6 +65,7 @@ LotterySystem
 | Random Selection: Randomly select a specified number of entrants from the waiting list | WaitingList|
 | Configuration: Allow organizers to specify the number of participants to select.       | Event      |
 | Re-select entrants when previously selected entrants decline or cancel                |Entrant    |
+| Notify selected entrants|  |
 
 Notification
 | Responsibility | Collaborators |
@@ -100,7 +104,7 @@ FirebaseIntegration
 | Data Storage |Event|
 | Real-Time Updates |Entrant|
 | Security: Manage authentication and access control for data|Organizer|
-|     |User     |
+| data storage for QRCode System    |User     |
 |     |QRScanner |
 |     |ImageManager|
 |     |FacilityProfile|
