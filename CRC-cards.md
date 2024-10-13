@@ -6,7 +6,7 @@
 | Manage profile: upload, update, or remove profile pictures | Notification  |
 | update personal information                                | DeviceIdentification |
 | Authenticate & identify: via device id                     | Event         |
-| Role attribute              | QRCode System |
+| Role attribute[entrants, organizer or both]             | QRCode System |
 
 
  Entrant       
@@ -39,6 +39,7 @@
 | manage hashed QR code data  | Event |
 | Enforce app policies by removing violating facilities  | User  |
 | Browse and manage all events, profiles, and images |ImageManager |
+| handles the assignment of roles to users|    |
 
  Event          
 | Responsibility| Collaborators |
