@@ -27,7 +27,9 @@
 6. **Existing Device (Recognized User)**:
    - If the device is already recognized (existing user), they are greeted with a welcome message, "Welcome back, [username]!".
    - From here, users are directed to the **User Start After Login Page**, where they can continue using the app without needing to sign in again.
+
 <img width="880" alt="entrant view login" src="https://github.com/user-attachments/assets/9d8a9e8b-775a-495c-8dbd-59748e968872">
+
 This is the user journey within the **EVENTO** app after a successful login, specifically for an entrant (a user who participates in events). Below is a detailed explanation of the flow:
 
 1. **User Logged In**:
@@ -65,6 +67,7 @@ This is the user journey within the **EVENTO** app after a successful login, spe
    - If there are no notifications, the user is shown a screen indicating **No Notifications**.
 
 <img width="710" alt="organizer view " src="https://github.com/user-attachments/assets/7e3dbd8a-1b9b-41e2-a833-9d85acb6d8f7">
+
 This is the user journey within the **EVENTO** app after a successful login, specifically for an Organizer (a user who creates and organizes the events). Below is a detailed explanation of the flow:
 
 1. **USER - Logged In Screen**:
@@ -85,7 +88,11 @@ This is the user journey within the **EVENTO** app after a successful login, spe
 4. **Notifications**:
    - This screen is for organizer notifications.
    - It appears to be showing an empty state with a message indicating "No Notifications!" for the user at the moment but will add notifications as the app runs or people signup for events.
+
+
 <img width="788" alt="admin view " src="https://github.com/user-attachments/assets/79560ab5-dd18-4e6e-ad50-b4d3fe36b833">
+
+
 This is the user journey within the **EVENTO** app after a successful login, specifically for an admin. Below is a detailed explanation of the flow:
 
 1. **Admin Profile (Editable)**:
