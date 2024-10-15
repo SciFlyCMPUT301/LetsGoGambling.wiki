@@ -161,3 +161,50 @@ Here’s a breakdown of each panel and its features in the "Organiser View" flow
    - Provides a textbox for additional communication or comments, and buttons for approving or rejecting the member's participation.
 
 This organiser flow manages events and members, allowing the creation, management, and monitoring of attendees for specific events.
+
+![image](https://github.com/user-attachments/assets/91548609-572e-4929-82b6-263e52c99c76)
+
+Here’s a breakdown of each panel and its features in the "Admin View" flow:
+
+1. **Admin Dashboard** (Bottom left):
+   - Acts as the central hub for the admin, with options like viewing profiles, events, and managing images.
+
+2. **Profiles List** (Middle left):
+   - Displays a list of users or profiles, showing basic details such as user name and status.
+   - Allows the admin to select specific profiles to view in more detail.
+
+3. **Profiles Details** (Middle center):
+   - Provides detailed information on a selected profile.
+   - Options to edit the profile are present, allowing changes to fields such as names, roles, or participation status.
+
+4. **Images** (Bottom center):
+   - Allows the admin to manage event or profile images.
+   - Displays a list of available image assets and options to upload or delete them.
+
+5. **Entrant Profile** (Top right):
+   - Displays an individual profile with the person’s name and role (such as an entrant to an event).
+   - The “Update” button likely allows editing of the member’s details.
+
+6. **Profiles QR Code** (Middle right):
+   - Allows the admin to generate a QR code for profiles or events.
+   - Provides options to share the QR code and a list of members registered to that event.
+
+7. **Event Member Status** (Middle right):
+   - Shows event details and members who have submitted a request for participation.
+   - Lists users with statuses such as accepted or waitlisted.
+
+8. **Elected Members List** (Top far right):
+   - Displays a list of members who have been accepted to participate in the event.
+   - Admin likely has the ability to manage or remove these members.
+
+9. **Profile Info Form** (Middle far right):
+   - Displays a form for editing user profile details such as name and contact information.
+   - Can be used for updating individual member data by the admin.
+
+10. **QR Code and User List** (Top middle-right):
+   - Shows a generated QR code along with a list of users registered for the event.
+   - This screen enables viewing and managing the attendee list or accessing other event-related details.
+
+11. **Detailed User List** (Bottom far right):
+   - Provides detailed information on members attending the event.
+   - Shows individual status updates like accepted, rejected, or waitlisted members.
