@@ -202,7 +202,7 @@ Here’s a breakdown of each panel and its features in the "Admin View" flow:
    - Can be used for updating individual member data by the admin.
 
 10. **QR Code and User List** (Top middle-right):
-   - Shows a generated QR code along with a list of users registered for the event.
+   - Shows a generated QR code along with a list of users registered for the event. 
    - This screen enables viewing and managing the attendee list or accessing other event-related details.
 
 11. **Detailed User List** (Bottom far right):
