@@ -30,7 +30,7 @@
 | Send notifications to entrants|QRCode System|
 | viewing entrant locations         |ImageManager|
 | handling geolocation settings|
-|Create and manage facility profile|
+| Create and manage facility profile|
 
  Admin           
 | Responsibility| Collaborators |
@@ -40,6 +40,7 @@
 | Enforce app policies by removing violating facilities  | User  |
 | Browse and manage all events, profiles, and images |ImageManager |
 | handles the assignment of roles to users|    |
+| remove users|   |
 
  Event          
 | Responsibility| Collaborators |
@@ -98,6 +99,7 @@ DeviceIdentification
 | ---------------| ------------- |
 | User Authentication: Identify entrants by their device without needing a username and password |Entrant|
 |                                                                                                |User|
+|                                                                                                |Admin|
 
 FirebaseIntegration
 | Responsibility | Collaborators |
@@ -110,7 +112,7 @@ FirebaseIntegration
 |     |ImageManager|
 |     |FacilityProfile|
  
-FacilityProfile
+FacilityProfile (one to one to organizer)
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | Profile Management: Store and manage organizer's facility information and Update facility details as needed|Event|
