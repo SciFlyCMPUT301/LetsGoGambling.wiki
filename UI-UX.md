@@ -27,3 +27,91 @@
 6. **Existing Device (Recognized User)**:
    - If the device is already recognized (existing user), they are greeted with a welcome message, "Welcome back, [username]!".
    - From here, users are directed to the **User Start After Login Page**, where they can continue using the app without needing to sign in again.
+<img width="880" alt="entrant view login" src="https://github.com/user-attachments/assets/9d8a9e8b-775a-495c-8dbd-59748e968872">
+This is the user journey within the **EVENTO** app after a successful login, specifically for an entrant (a user who participates in events). Below is a detailed explanation of the flow:
+
+1. **User Logged In**:
+   - The user sees a welcome screen that greets them by their username, confirming they are successfully logged in.
+
+2. **Entrant View Main Dashboard**:
+   - Once logged in, the user is taken to the main dashboard or home screen, which lists available events.
+   - The user can see:
+     - **Search bar**: To look for specific events.
+     - **Category filters**: Buttons like "Upcoming," "Participated," and other relevant categories.
+     - **Event cards**: Events are listed with relevant details such as the title, a brief description, and an image for each event.
+
+3. **Entrant Profile(Editable)**:
+   - The user can navigate to their profile by selecting the profile section.
+   - Here, the user can:
+     - View their **Username**.
+     - Edit their **Full Name**, **Email Address**, and **Phone Number**.
+     - There are **Edit Profile** and **Save** options to update personal information.
+   
+4. **Event Details**:
+   - When the user clicks on an event from the dashboard or event list, they are taken to the detailed event page.
+   - The event page includes:
+     - **Event Name** (e.g., "International Band Music Concert").
+     - **Event Date**, **Time**, and **Location**.
+     - **Event Description**: Providing more details about the event.
+     - Users can interact with the event through options like **Like**, **Join**, and possibly share or save the event for later.
+
+5. **Enrolled Events (Signed Up Events)**:
+   - From the dashboard or the profile, the user can view events they've signed up for.
+   - If there are no upcoming events, a message like **"No Upcoming Event"** is displayed.
+   - Users can also explore new events through the **Explore Events** button, taking them back to the event list.
+
+6. **Notifications(Yes/No)**:
+   - The app also provides a notifications section where the user can see updates or reminders.
+   - If there are no notifications, the user is shown a screen indicating **No Notifications**.
+
+<img width="710" alt="organizer view " src="https://github.com/user-attachments/assets/7e3dbd8a-1b9b-41e2-a833-9d85acb6d8f7">
+This is the user journey within the **EVENTO** app after a successful login, specifically for an Organizer (a user who creates and organizes the events). Below is a detailed explanation of the flow:
+
+1. **USER - Logged In Screen**:
+   - This screen welcomes the user by displaying a message that confirms they have successfully logged in.
+   - It's designed to show the username and a message like "Welcome back, (username)! You are successfully logged in."
+   - This appears to be the first screen the user sees upon logging into the app.
+
+2. **Organizer Event List (Main Dashboard)**:
+   - This screen shows a list of events that the organizer is managing.
+   - The list contains event details such as the event date, time, title, and location.
+   - The top of the screen has filters like "PRIVATE," "ONLINE," and "HYBRID" to help the user categorize or filter the events based on type.
+
+3. **Organizer Profile**:
+   - This screen seems to allow the event organizer to manage their profile details.
+   - The fields include the facility name, email address, phone number, and additional fields (perhaps for more details).
+   - There are two buttons at the bottom: **CANCEL** (to discard changes) and **DELETE** (possibly to delete the profile or specific details).
+
+4. **Notifications**:
+   - This screen is for organizer notifications.
+   - It appears to be showing an empty state with a message indicating "No Notifications!" for the user at the moment but will add notifications as the app runs or people signup for events.
+<img width="788" alt="admin view " src="https://github.com/user-attachments/assets/79560ab5-dd18-4e6e-ad50-b4d3fe36b833">
+This is the user journey within the **EVENTO** app after a successful login, specifically for an admin. Below is a detailed explanation of the flow:
+
+1. **Admin Profile (Editable)**:
+   - This screen allows the admin to edit their profile information.
+   - Fields like "Username," "Email," and "Phone Number" are present, allowing the admin to update their details.
+   - There are **CANCEL** and **SAVE** buttons for discarding or saving changes to the profile.
+
+2. **Admin Panels**:
+   - This screen provides a dashboard with quick links to manage different sections of the app, including:
+     - **EVENTS**:For managing or viewing events.
+     - **USERS**:For app users 
+     - **FACILITIES**:For managing locations or venues.
+     - **IMAGES**:For managing media or images related to events or user profiles.
+
+3. **Recent Changes**:
+   - This panel shows the admin a log or history of recent activities within the system.
+   - In the current state, the screen shows "No recent activity," indicating nothing has been logged or modified recently.
+
+4. **Menu (Admin Side Navigation)**:
+   - This is the admin’s side menu, providing options such as:
+     - **My Profile**: Takes the admin to their profile page.
+     - **Messages**For communication or notifications within the app.
+     - **Event Calendar**:A view for the admin to see upcoming events.
+     - **Sign Out**: A button to log out of the admin session.
+
+5. **User Logged-In Screen (Admin)**:
+   - Similar to the regular user log-in confirmation screen, but in this case, the user is the admin.
+   - Displays a "Welcome back" message confirming the admin's successful login.
+
