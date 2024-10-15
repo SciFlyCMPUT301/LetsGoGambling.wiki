@@ -30,7 +30,7 @@
 | Send notifications to entrants|QRCode System|
 | viewing entrant locations         |ImageManager|
 | handling geolocation settings|
-| Create and manage facility profile|
+|Create and manage facility profile|
 
  Admin           
 | Responsibility| Collaborators |
