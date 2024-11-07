@@ -27,7 +27,15 @@ User Manager
 | manage the current user related events,   | Facility
 | identify if the current user is organizer| Event         |
 
+Main activity?
 
+Location
+| Responsibility                                             | Collaborators |
+| ---------------------------------------------------------- | ------------- |
+| define longitude, latitude, address    |User
+| | |
+|   | Facility
+| | Event         |
 
 
  Entrant (subclass of user)     
