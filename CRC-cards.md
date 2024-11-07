@@ -4,10 +4,31 @@
 | ---------------------------------------------------------- | ------------- |
 | get device id, set device id, get user name, set user name | Profile      |
 | get user email, set user email, get user phone number, | Roles|
-| set user phone number, get user location     | 
+| set user phone number, get user location     | User Manager|
 | set user location, get roles, set roles to user | Event         |
 | manage roles, check if user has/add/remove role | |
 |profile pictures management, generate, upload profile photo|
+
+Role
+
+| Responsibility                                             | Collaborators |
+| ---------------------------------------------------------- | ------------- |
+| define different roles,|User
+| entrant, admin, organizer  | Roles|
+|  | User Manager
+| | Event         |
+
+User Manager
+
+| Responsibility                                             | Collaborators |
+| ---------------------------------------------------------- | ------------- |
+| retrieve current user, current user's device id| Profile      |User
+| finds the user's facility, determine if user has the facility | Roles|
+| manage the current user related events,   | Facility
+| identify if the current user is organizer| Event         |
+
+
+
 
  Entrant (subclass of user)     
 | Responsibility                                   | Collaborators |
