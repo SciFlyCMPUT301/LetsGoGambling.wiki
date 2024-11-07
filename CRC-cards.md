@@ -2,12 +2,12 @@
  User           
 | Responsibility                                             | Collaborators |
 | ---------------------------------------------------------- | ------------- |
-| store personal information:name, email.                    | User      |
-| Manage profile: upload, update, or remove profile pictures | Notification  |
-| update personal information                                | DeviceIdentification |
-| Authenticate & identify: via device id                     | Event         |
-| Role attribute[entrants, organizer or both]             | QRCode System |
-
+| get device id, set device id, get user name, set user name | Profile      |
+| get user email, set user email, get user phone number, | Roles|
+| set user phone number, get user location     | 
+| set user location, get roles, set roles to user | Event         |
+| manage roles, check if user has/add/remove role | |
+|profile pictures management, generate, upload profile photo|
 
  Entrant (subclass of user)     
 | Responsibility                                   | Collaborators |
