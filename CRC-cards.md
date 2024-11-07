@@ -50,9 +50,48 @@ Facility(one to one to organizer)
 waitinglist 
 | Responsibility | Collaborators |
 | ---------------| ------------- |
-| define day month year |Event|
+| keep track of the "waiting list" stage|Event|
+|keep track of signed up list, accepted list|User|
+|and also the canceled list, waiting list's user IDs|Notification
+| draw the lottery winners and replacement|Facility|
+|define the maximum participant||
+
+OrganizerMenuFragment 
+
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+| navigate to the 4 list fragment|Event|
+|allow organizers to draw the winners|User|
+|allow organizers to draw replacement|Notification
+|should also allow user to send notification|Facility|
+||waitinglist|
+
+ViewAcceptedListFragment 
+
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+| allow organizer to view the user ids |Event|
+|has been selected for the event |User|
 
 
+ViewSignedListFragment 
+
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+| allow organizer to view the user ids |Event|
+|has been signed for the event |User|
+
+ViewWaitingListFragment
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+| allow organizer to view the user ids |Event|
+|has been added to the waiting list of the event |User|
+
+ViewCanceledListFragment
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+| allow organizer to view the user ids |Event|
+|has been selected but didn't signed up|User|
 
 
 
@@ -67,56 +106,11 @@ waitinglist
 | Be warned before joining waiting lists that require geolocation||
 
 
- Organizer (subclass of user)     
-| Responsibility                    | Collaborators |
-| ----------------------------------| ------------- |
-| Create, update, and delete event  | Event         |
-| Upload and manage event posters   | WaitingList  |
-| View and manage entrants on waiting lists|LotterySystem|
-| Initiate and monitor lottery drawings|Notification|
-| Send notifications to entrants|QRCode System|
-| viewing entrant locations         |ImageManager|
-| handling geolocation settings|
-|Create and manage facility profile|
 
- Admin           
-| Responsibility| Collaborators |
-| ------------- | ------------- |
-| Remove events, profiles and images |QRCode System|
-| manage hashed QR code data  | Event |
-| Enforce app policies by removing violating facilities  | User  |
-| Browse and manage all events, profiles, and images |ImageManager |
-| handles the assignment of roles to users|    |
-| remove users|   |
 
- Event          
-| Responsibility| Collaborators |
-| ------------- | ------------- |
-| store event details: name, location, date, capacity, geolocation requirement | Organizer     |
-| generate unique QR codes                          | WaitingList   |
-| send notifications to the entrants                | LotterySystem |
-| create event image                                | Notification  |
-| Provide entrant data for viewing and management   | ImageManager  |
-| geolocation requirement handling| |
+ 
 
- WaitingList         
-| Responsibility| Collaborators |
-| ------------- | ------------- |
-|  Organizers Manage entrants: add or remove entrants from the waiting list | Event.      |
-|  Enforce capacity constraints if set by the organizer          | Entrant     |
-|  Provide entrant data for lottery selection                    | Notification|
-|  Entrants can join and leave the waiting list                  |Organizer|
-|  handling geolocation requirements |  |
-
-LotterySystem          
-| Responsibility | Collaborators |
-| ---------------| ------------- |
-| Random Selection: Randomly select a specified number of entrants from the waiting list | WaitingList|
-| Configuration: Allow organizers to specify the number of participants to select.       | Event      |
-| Re-select entrants when previously selected entrants decline or cancel                |Entrant    |
-| Notify selected entrants|  |
-
-Notification
+Notification (haven't implemented) 
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | Notification Delivery: send notification to entrants                                                         |Entrant  |
@@ -124,41 +118,12 @@ Notification
 | Notification Types: Handle different types of notifications (selection results, event updates, cancellations)|Organizer|
 | Sending notifications on behalf of organizers and admin| |
 
-QRCode System
-| Responsibility | Collaborators |
-| ---------------| ------------- |
-| QR Code Generation|Event               |
-| QR Code Scanning  |Entrant             |
-| Store hashed QR code data  |Organizer           |
-| Provide event access via QR code  |FirebaseIntegration|
 
 
-ImageManager
+QR code event generator 
 | Responsibility | Collaborators |
 | ---------------| ------------- |
-| Image Management: Store, retrieve, update, and delete                   |Event  |
-| Administration: Allow administrators to remove images violating policies|Admin  |
-| upload, upload event image                                              |User |
-| generating default profile images based on profile name, collaborating with User |Organizer|
-
-DeviceIdentification
-| Responsibility | Collaborators |
-| ---------------| ------------- |
-| User Authentication: Identify entrants by their device without needing a username and password |Entrant|
-|                                                                                                |User|
-|                                                                                                |Admin|
-
-FirebaseIntegration
-| Responsibility | Collaborators |
-| ---------------| ------------- |
-| Data Storage |Event|
-| Real-Time Updates |Entrant|
-| Security: Manage authentication and access control for data|Organizer|
-| data storage for QRCode System    |User     |
-|     |QRScanner |
-|     |ImageManager|
-|     |FacilityProfile|
- 
+| generate QR code, hash generation |QRcodeGenrator|
 
  
          
