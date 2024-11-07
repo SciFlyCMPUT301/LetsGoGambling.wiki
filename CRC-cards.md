@@ -33,9 +33,27 @@ Location
 | Responsibility                                             | Collaborators |
 | ---------------------------------------------------------- | ------------- |
 | define longitude, latitude, address    |User
-| | |
 |   | Facility
 | | Event         |
+
+Facility(one to one to organizer)
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+| Manage facility data, address, organizer, event related to this facility|Organizer |
+| add remove facility from the current facility |Event|
+
+ Date
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+| define day month year |Event|
+
+waitinglist 
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+| define day month year |Event|
+
+
+
 
 
  Entrant (subclass of user)     
@@ -141,14 +159,6 @@ FirebaseIntegration
 |     |ImageManager|
 |     |FacilityProfile|
  
-FacilityProfile (one to one to organizer)
-| Responsibility | Collaborators |
-| ---------------| ------------- |
-| Profile Management: Store and manage organizer's facility information and Update facility details as needed|Event|
-| Event Association: Associate events with the facility profile|Organizer|
-
-
-
 
  
          
