@@ -6,6 +6,8 @@ Welcome to the LetsGoGambling wiki!
 
 [Updated UI/UX](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/Updated-UI-UX)
 
+[UML Diagram](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/UML-diagram-page)
+
 # Meeting Notes
 
 - **[November 4th Meeting](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/Sprint-%E2%80%90-Meeting-notes#november-4th-meeting)**
