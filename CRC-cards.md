@@ -120,6 +120,24 @@ Profile
 |Provide methods to retrieve and update profile details|Event
 
 
+Login
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+|Display the login screen and manage the initial user login process|User|
+|Retrieve the device ID and determine if the user is new or returning|UserManager|
+|Navigate to the appropriate fragment based on user status and QR code scan||
 
- 
+Event 
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+|allow organizer to create event with event details|User|
+|Display a list of event, allow user to join and leave specific event|waitinglist| 
+|display QR code, poster |QR code|
+
+Admin
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+|manage event, facility, images, users detail|Event
+||Facility
+||User, User Manager
 
