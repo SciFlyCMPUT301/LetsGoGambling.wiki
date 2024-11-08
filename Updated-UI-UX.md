@@ -118,4 +118,58 @@ The screens are connected with arrows indicating navigation paths and functional
    - Users navigate to **Profile** from the **Home Page**.
    - Here, they can view and update their profile information. Changes are saved by tapping **Save** after editing.
 
+**Admin View Flow:**
 
+![SciFly](https://github.com/user-attachments/assets/eb0bdf73-7963-4bfb-aa09-a23eee32727d)
+
+1. **Admin Profile Screen**:
+   - This is the main dashboard for administrators, displaying the username at the top.
+   - From here, admins can access four main sections:
+     - **Events**: Manage all events in the system.
+     - **Users**: Access and manage user information.
+     - **Facilities**: Oversee facility details.
+     - **Images**: Manage image assets related to events or users.
+
+2. **Event List**:
+   - Displays a list of events, each represented by an item (e.g., “Item 1,” “Item 2”).
+   - At the bottom, there are two buttons:
+     - **Admin Page**: A shortcut to return to the **Admin Profile** screen.
+     - **Add**: Opens a screen for adding new events to the list.
+
+3. **User List**:
+   - Lists all users in the system, with each user represented by an item.
+   - Similar to the **Event List** screen, there are two buttons:
+     - **Admin Page**: Redirects back to the **Admin Profile**.
+     - **Add**: Allows the admin to add new users to the system.
+
+4. **Facility List**:
+   - Shows a list of facilities available for events or other purposes.
+   - Contains two buttons at the bottom:
+     - **Admin Page**: Links back to the **Admin Profile** screen.
+     - **Add**: Opens a screen for adding new facilities.
+
+5. **Image List**:
+   - This screen displays a list of image items, which could be media assets associated with events or users.
+   - Like the other list screens, there are two bottom buttons:
+     - **Admin Page**: A shortcut to navigate back to the **Admin Profile**.
+     - **Add**: Allows for adding new images to the list.
+
+### Flow Details:
+
+1. **Starting Point**:
+   - The admin begins at the **Admin Profile Screen**, where they can choose to manage events, users, facilities, or images.
+
+2. **Navigation from Admin Profile**:
+   - Selecting a category (e.g., **Events**) takes the admin to the respective list (e.g., **Event List**).
+   - Each list screen allows the admin to:
+     - View and manage items within that category.
+     - Use the **Admin Page** button to quickly return to the **Admin Profile Screen**.
+     - Add new items to the list by tapping the **Add** button.
+
+3. **Adding New Items**:
+   - Each list screen provides an **Add** button, which presumably opens a form to input details for a new item (e.g., new event, new user, etc.).
+
+4. **Returning to Admin Profile**:
+   - The **Admin Page** button at the bottom of each list screen serves as a shortcut to return to the **Admin Profile Screen**, making navigation efficient and intuitive.
+
+This admin dashboard offers a centralized and organized way for administrators to manage events, users, facilities, and images, with clear navigation and easy access to adding new items or returning to the main admin hub.
