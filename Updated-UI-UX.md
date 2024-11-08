@@ -47,6 +47,7 @@ The storyboard illustrates the organizer's view of an Event Lottery System appli
 
 The screens are connected with arrows indicating navigation paths and functionality flows, such as viewing, replacing, and managing participants within the app.
 
+**Existing User Flow:**
 
 ![SciFly](https://github.com/user-attachments/assets/c9ac64e8-1f98-4864-bfbb-d404bee13a07)
 
