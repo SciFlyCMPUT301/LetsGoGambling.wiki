@@ -21,3 +21,27 @@ NEW USER
 4. **Notifications Page**: Shows notifications for the user. If no notifications are available, a message is displayed with an option to go back to the home page.
 
 5. **User Profile Page**: Similar to the profile creation view, this page lets users view and edit their profile, upload or remove a photo, and edit information like name, email, and phone.
+
+
+ORGANIZER VIEW
+<img width="492" alt="Screenshot 2024-11-08 at 12 42 51 PM" src="https://github.com/user-attachments/assets/8aa6a62a-6e23-4d7f-83ca-257c1c40e531">
+The storyboard illustrates the organizer's view of an Event Lottery System application, showing different functionalities accessible from the main organizer screen. Here’s a breakdown:
+
+1. **Event List**: The organizer starts by selecting an event from a list of available events (e.g., "Event Title 9") to manage various participant lists and actions for that event.
+
+2. **Organizer View Menu**: Upon selecting an event, the organizer can access options such as:
+   - **View Waiting List**: Displays participants waiting to join the event.
+   - **Draw Winners**: Randomly selects participants from the waiting list and displays them in a "Winners List."
+   - **View Selected Participants**: Shows a list of participants who have been selected for the event.
+   - **View Canceled Participants**: Lists participants who were canceled or withdrew from the event.
+   - **View Signed-Up Participants**: Displays participants who successfully signed up.
+   - **Draw Replacement**: Allows the organizer to select replacements if winners decline.
+   - **Show QR Code**: Likely provides a QR code for event check-ins or information.
+
+3. **Navigation**: Each screen has a “Back to Home” or similar button for easy navigation back to the main organizer screen or event list.
+
+<img width="518" alt="Screenshot 2024-11-08 at 12 46 56 PM" src="https://github.com/user-attachments/assets/727c5aa1-a776-4cec-86f6-e518fa31b5f2">
+QR Code Screen: Shows a QR code specific to the event.
+Replacement Draw Screen: Displays a list of newly selected participants if a previous winner cannot attend.
+Canceled Participants Screen: Shows a list of participants who have canceled their participation.
+Sign-up List Screen: Displays the entire list of participants signed up for the event.
