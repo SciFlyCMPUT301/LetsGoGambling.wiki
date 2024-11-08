@@ -4,7 +4,7 @@ Welcome to the LetsGoGambling wiki!
 [CRC cards](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/CRC-cards)
 [UI UX / Storyboard](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/UI-UX)
 
-[Updated UI/UX https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/Updated-UI-UX]
+[Updated UI/UX] (https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/Updated-UI-UX)
 
 # Meeting Notes
 
