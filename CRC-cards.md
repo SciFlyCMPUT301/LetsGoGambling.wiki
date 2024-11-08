@@ -95,21 +95,6 @@ ViewCanceledListFragment
 
 
 
- Entrant (subclass of user)     
-| Responsibility                                   | Collaborators |
-| -------------------------------------------------| ------------- |
-| join/leave the event waiting list                | Event         |
-| receive notification of the lottery              | WaitingList   |
-| after selected to event: manage accept or decline| LotterySystem |
-| Opt out of receiving notifications               |Notification  |
-| View event details via QR code scanning          | User       |
-| Be warned before joining waiting lists that require geolocation||
-
-
-
-
- 
-
 Notification (haven't implemented) 
 | Responsibility | Collaborators |
 | ---------------| ------------- |
@@ -124,9 +109,16 @@ QR code event generator
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | generate QR code, hash generation |QRcodeGenrator|
+| show the result of QR code | Event|
 
- 
-         
+
+Profile 
+| Responsibility | Collaborators |
+| ---------------| ------------- |
+|Store entrant's personal details (name, email, phone number)|User|
+|Manage notification preferences for the entrant|Notification 
+|Provide methods to retrieve and update profile details|Event
+
 
 
  
