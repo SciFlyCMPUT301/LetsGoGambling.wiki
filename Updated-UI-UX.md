@@ -25,6 +25,7 @@ NEW USER
 
 ORGANIZER VIEW
 <img width="492" alt="Screenshot 2024-11-08 at 12 42 51 PM" src="https://github.com/user-attachments/assets/8aa6a62a-6e23-4d7f-83ca-257c1c40e531">
+<img width="518" alt="Screenshot 2024-11-08 at 12 46 56 PM" src="https://github.com/user-attachments/assets/727c5aa1-a776-4cec-86f6-e518fa31b5f2">
 The storyboard illustrates the organizer's view of an Event Lottery System application, showing different functionalities accessible from the main organizer screen. Here’s a breakdown:
 
 1. **Event List**: The organizer starts by selecting an event from a list of available events (e.g., "Event Title 9") to manage various participant lists and actions for that event.
@@ -40,8 +41,4 @@ The storyboard illustrates the organizer's view of an Event Lottery System appli
 
 3. **Navigation**: Each screen has a “Back to Home” or similar button for easy navigation back to the main organizer screen or event list.
 
-<img width="518" alt="Screenshot 2024-11-08 at 12 46 56 PM" src="https://github.com/user-attachments/assets/727c5aa1-a776-4cec-86f6-e518fa31b5f2">
-QR Code Screen: Shows a QR code specific to the event.
-Replacement Draw Screen: Displays a list of newly selected participants if a previous winner cannot attend.
-Canceled Participants Screen: Shows a list of participants who have canceled their participation.
-Sign-up List Screen: Displays the entire list of participants signed up for the event.
+The screens are connected with arrows indicating navigation paths and functionality flows, such as viewing, replacing, and managing participants within the app.
