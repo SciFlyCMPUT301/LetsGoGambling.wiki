@@ -46,3 +46,75 @@ The storyboard illustrates the organizer's view of an Event Lottery System appli
 3. **Navigation**: Each screen has a “Back to Home” or similar button for easy navigation back to the main organizer screen or event list.
 
 The screens are connected with arrows indicating navigation paths and functionality flows, such as viewing, replacing, and managing participants within the app.
+
+
+![SciFly](https://github.com/user-attachments/assets/c9ac64e8-1f98-4864-bfbb-d404bee13a07)
+
+1. **Welcome Screen (Existing User)**:
+   - This screen is a welcome page for returning users, displaying a greeting with the username or ID (e.g., “Welcome back, {deviceID}”).
+   - After this screen, users are directed to the **Home Page**, setting the initial tone with a personal touch.
+
+2. **Home Page**:
+   - The main navigation hub, allowing users to access four main features: **Create Event**, **Events**, **Notifications**, and **Profile**.
+   - Each button links to a specific screen, creating a straightforward and efficient flow for users to navigate the app.
+
+3. **Create Event (Event Creation Form)**:
+   - This screen lets users create a new event by entering details such as:
+     - Event Name
+     - Location
+     - Participant Limit
+     - Ticket Price
+   - The “Create Event” button at the bottom saves the information and likely adds the event to the **Events** list, visible to all users.
+
+4. **Events (Event List)**:
+   - This screen shows a list of available events, each with an icon and brief details like event name and description.
+   - Users can scroll through this list to browse events. Tapping on an event redirects to a more detailed event page (not shown in the prototype).
+   - An **Add** button at the bottom allows users to add a new event, providing a shortcut to the **Create Event** screen.
+
+5. **Event Creation Page (Confirmation/Editing)**:
+   - After filling out the event creation form, users are directed here to confirm the information.
+   - Users can make further edits if needed before finalizing the event.
+
+6. **Notifications**:
+   - This screen displays any notifications relevant to the user, such as updates or reminders related to events.
+   - If there are no notifications, users see a message like “No notifications,” with an option to enable notifications if disabled.
+
+7. **Profile Page**:
+   - This screen allows users to view and edit their profile information, including:
+     - Username
+     - Email address
+     - Phone number
+     - Gender
+   - Users can tap **Edit Profile** to make changes and **Save** to update their profile details.
+
+### Flow Details:
+
+1. **Starting Point**:
+   - Users who return to the app see the **Welcome Screen**, after which they’re taken to the **Home Page**.
+
+2. **Navigation**:
+   - From the **Home Page**, users can access any major feature:
+     - **Create Event**: Opens the event creation form.
+     - **Events**: Shows the list of current events.
+     - **Notifications**: Shows any new alerts or updates.
+     - **Profile**: Opens the user profile for viewing or editing personal details.
+
+3. **Event Creation Flow**:
+   - Users tap **Create Event** from the **Home Page** or the **Add** button on the **Events** screen.
+   - They’re taken to the **Create Event** form to enter event details.
+   - After filling out the form, users can confirm and edit information on the **Event Creation Page**.
+   - Once confirmed, the event gets added to the **Events** list.
+
+4. **Browsing Events**:
+   - Users navigate to the **Events** screen to browse and select events.
+   - Each event can be clicked for more details (not shown here).
+   
+5. **Notification Flow**:
+   - Users check **Notifications** to stay updated with reminders or event-related alerts.
+   - If notifications are disabled, there’s an option to turn them on.
+
+6. **Profile Management**:
+   - Users navigate to **Profile** from the **Home Page**.
+   - Here, they can view and update their profile information. Changes are saved by tapping **Save** after editing.
+
+
