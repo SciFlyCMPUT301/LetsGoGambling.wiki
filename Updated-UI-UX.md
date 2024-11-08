@@ -23,9 +23,11 @@ NEW USER
 5. **User Profile Page**: Similar to the profile creation view, this page lets users view and edit their profile, upload or remove a photo, and edit information like name, email, and phone.
 
 
-ORGANIZER VIEW
+ORGANIZER VIEW \
+
 <img width="492" alt="Screenshot 2024-11-08 at 12 42 51 PM" src="https://github.com/user-attachments/assets/8aa6a62a-6e23-4d7f-83ca-257c1c40e531">
-<img width="518" alt="Screenshot 2024-11-08 at 12 46 56 PM" src="https://github.com/user-attachments/assets/727c5aa1-a776-4cec-86f6-e518fa31b5f2">
+<img width="518" alt="Screenshot 2024-11-08 at 12 46 56 PM" src="https://github.com/user-attachments/assets/727c5aa1-a776-4cec-86f6-e518fa31b5f2">\
+
 The storyboard illustrates the organizer's view of an Event Lottery System application, showing different functionalities accessible from the main organizer screen. Here’s a breakdown:
 
 1. **Event List**: The organizer starts by selecting an event from a list of available events (e.g., "Event Title 9") to manage various participant lists and actions for that event.
