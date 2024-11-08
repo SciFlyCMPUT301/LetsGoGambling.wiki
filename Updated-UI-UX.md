@@ -1,3 +1,8 @@
+Complete UI/UX:
+
+![SciFly (2)](https://github.com/user-attachments/assets/494e7e52-99f8-4ed6-b089-57e0950cfc8b)
+
+
 <img width="917" alt="Screenshot 2024-11-08 at 12 30 13 PM" src="https://github.com/user-attachments/assets/7c191000-25a1-4b3c-af96-fa31dd26bc20">
 
 
