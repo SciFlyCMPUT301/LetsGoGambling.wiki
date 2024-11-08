@@ -27,7 +27,6 @@ User Manager
 | manage the current user related events,   | Facility
 | identify if the current user is organizer| Event         |
 
-Main activity?
 
 Location
 | Responsibility                                             | Collaborators |
@@ -66,32 +65,6 @@ OrganizerMenuFragment
 |should also allow user to send notification|Facility|
 ||waitinglist|
 
-ViewAcceptedListFragment 
-
-| Responsibility | Collaborators |
-| ---------------| ------------- |
-| allow organizer to view the user ids |Event|
-|has been selected for the event |User|
-
-
-ViewSignedListFragment 
-
-| Responsibility | Collaborators |
-| ---------------| ------------- |
-| allow organizer to view the user ids |Event|
-|has been signed for the event |User|
-
-ViewWaitingListFragment
-| Responsibility | Collaborators |
-| ---------------| ------------- |
-| allow organizer to view the user ids |Event|
-|has been added to the waiting list of the event |User|
-
-ViewCanceledListFragment
-| Responsibility | Collaborators |
-| ---------------| ------------- |
-| allow organizer to view the user ids |Event|
-|has been selected but didn't signed up|User|
 
 
 
