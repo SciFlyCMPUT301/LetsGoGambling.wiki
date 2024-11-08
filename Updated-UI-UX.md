@@ -1,7 +1,7 @@
 <img width="917" alt="Screenshot 2024-11-08 at 12 30 13 PM" src="https://github.com/user-attachments/assets/7c191000-25a1-4b3c-af96-fa31dd26bc20">
 
-
-NEW USER 
+\
+**NEW USER **
 <img width="590" alt="Screenshot 2024-11-08 at 12 27 54 PM" src="https://github.com/user-attachments/assets/db025588-4955-4e04-943e-bace7b48cc34">
 
 1. **New Device**: Welcomes new users and prompts profile creation if the device ID is unrecognized.
@@ -25,7 +25,7 @@ NEW USER
 5. **User Profile Page**: Similar to the profile creation view, this page lets users view and edit their profile, upload or remove a photo, and edit information like name, email, and phone.
 
 
-ORGANIZER VIEW 
+**ORGANIZER VIEW **
 
 <img width="492" alt="Screenshot 2024-11-08 at 12 42 51 PM" src="https://github.com/user-attachments/assets/8aa6a62a-6e23-4d7f-83ca-257c1c40e531">
 <img width="518" alt="Screenshot 2024-11-08 at 12 46 56 PM" src="https://github.com/user-attachments/assets/727c5aa1-a776-4cec-86f6-e518fa31b5f2">
