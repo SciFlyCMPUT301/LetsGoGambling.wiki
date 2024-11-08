@@ -27,8 +27,7 @@
 
 **ORGANIZER VIEW**
 
-<img width="492" alt="Screenshot 2024-11-08 at 12 42 51 PM" src="https://github.com/user-attachments/assets/8aa6a62a-6e23-4d7f-83ca-257c1c40e531">
-<img width="518" alt="Screenshot 2024-11-08 at 12 46 56 PM" src="https://github.com/user-attachments/assets/727c5aa1-a776-4cec-86f6-e518fa31b5f2">
+![SciFly (1)](https://github.com/user-attachments/assets/db04c47e-2a91-4412-b9d3-4b99f81a534f)
 
 The storyboard illustrates the organizer's view of an Event Lottery System application, showing different functionalities accessible from the main organizer screen. Here’s a breakdown:
 
