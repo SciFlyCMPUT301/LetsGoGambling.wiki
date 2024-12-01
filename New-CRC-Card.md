@@ -46,7 +46,7 @@ Location
 | add and remove facility  |Event|
 
 
-** Date**
+**Date**
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | define day month year |Event|
@@ -82,7 +82,7 @@ Notification (haven't implemented)
 
 
 
-**QR code event generator **
+**QR code event generator**
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | generate QR code, hash generation |QRcodeGenrator|
