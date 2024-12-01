@@ -1,30 +1,34 @@
-User           
+**User**          
 | Responsibility                                             | Collaborators |
 | ---------------------------------------------------------- | ------------- |
-| get device id, set device id, get user name, set user name | Profile      |
-| get user email, set user email, get user phone number, | Roles|
-| set user phone number, get user location     | User Manager|
-| set user location, get roles, set roles to user | Event         |
-| manage roles, check if user has/add/remove role | |
-|profile pictures management, generate, upload profile photo|
+| Get and set device ID for user identification | Profile      |
+| Get and set user name for profile management | Roles|
+| Get and set user email and phone number for contact information   | User Manager|
+| Get and set user location for geolocation-based services. | Event         |
+| Manage roles: get roles, set roles, check if user has a role, add/remove roles| |
+| Handle profile picture functionalities: generate, upload, set default, and update||
+| Manage user participation in events ||
 
-Role
 
+**Role**  
 | Responsibility                                             | Collaborators |
 | ---------------------------------------------------------- | ------------- |
-| define different roles,|User
-| entrant, admin, organizer  | Roles|
-|  | User Manager
-| | Event         |
+| Define and manage roles available in the system |User|
+| Provide predefined constants for roles: entrant, admin, organizer | Roles|
+| Ensure role-based access control for events and facilities | User Manager|
+| | Event   |
+| | Facility|
 
-User Manager
 
+**User Manager** 
 | Responsibility                                             | Collaborators |
 | ---------------------------------------------------------- | ------------- |
-| retrieve current user, current user's device id| Profile      |User
-| finds the user's facility, determine if user has the facility | Roles|
-| manage the current user related events,   | Facility
-| identify if the current user is organizer| Event         |
+| Retrieve current user and their device ID, manage user profile data      |User
+| Query and manage the facility associated with the current user, including determining existence| Roles|
+| Retrieve and manage the user's events   | Facility
+| Set and manage the current user's roles and permissions for the app| Event |
+||Profile
+|Handle geolocation updates for the current user|Location
 
 
 Location
@@ -34,16 +38,19 @@ Location
 |   | Facility
 | | Event         |
 
-Facility(one to one to organizer)
+
+**Facility(one to one to organizer)** 
 | Responsibility | Collaborators |
 | ---------------| ------------- |
-| Manage facility data, address, organizer, event related to this facility|Organizer |
-| add remove facility from the current facility |Event|
+| Manage facility data: name, id, address| Organizer |
+| add and remove facility  |Event|
 
- Date
+
+** Date**
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | define day month year |Event|
+
 
 waitinglist 
 | Responsibility | Collaborators |
@@ -54,8 +61,8 @@ waitinglist
 | draw the lottery winners and replacement|Facility|
 |define the maximum participant||
 
-OrganizerMenuFragment 
 
+OrganizerMenuFragment 
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | navigate to the 4 list fragment|Event|
@@ -63,8 +70,6 @@ OrganizerMenuFragment
 |allow organizers to draw replacement|Notification
 |should also allow user to send notification|Facility|
 ||waitinglist|
-
-
 
 
 Notification (haven't implemented) 
@@ -77,7 +82,7 @@ Notification (haven't implemented)
 
 
 
-QR code event generator 
+**QR code event generator **
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | generate QR code, hash generation |QRcodeGenrator|
@@ -99,6 +104,7 @@ Login
 |Retrieve the device ID and determine if the user is new or returning|UserManager|
 |Navigate to the appropriate fragment based on user status and QR code scan||
 
+
 Event 
 | Responsibility | Collaborators |
 | ---------------| ------------- |
@@ -106,9 +112,11 @@ Event
 |Display a list of event, allow user to join and leave specific event|waitinglist| 
 |display QR code, poster |QR code|
 
-Admin
+
+**Admin**
 | Responsibility | Collaborators |
 | ---------------| ------------- |
-|manage event, facility, images, users detail|Event
+|Delete and edit event, facility, images, users detail|Event
 ||Facility
 ||User, User Manager
+||QRcode
