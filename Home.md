@@ -11,7 +11,7 @@ Welcome to the LetsGoGambling wiki!
 
 # Meeting Notes
 
-- **[November 27th Meeting](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/Sprint-%E2%80%90-Meeting-notes#november-4th-meeting)**
+- **[November 27th Meeting](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/Sprint-%E2%80%90-Meeting-notes#november-27th-meeting)**
 - **[November 4th Meeting](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/Sprint-%E2%80%90-Meeting-notes#november-4th-meeting)**
 - **[November 1st Meeting](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/Sprint-%E2%80%90-Meeting-notes#november-1st-meeting)**
 - **[October 30th Meeting](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/Sprint-%E2%80%90-Meeting-notes#october-30th-meeting)**
