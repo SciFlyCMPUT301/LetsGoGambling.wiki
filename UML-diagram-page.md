@@ -8,3 +8,5 @@
 
 Combined UML diagram
 ![CombinedUML](https://github.com/user-attachments/assets/b94bdd43-68cf-4409-a684-16de5ef1fee6)
+Updated UML
+![UML](https://github.com/user-attachments/assets/4961f4d2-5ca9-496b-b10a-6972b31de031)
