@@ -1,6 +1,6 @@
 Complete UI/UX:
 
-![Uploading image.png…]()
+![SciFly](https://github.com/user-attachments/assets/aded5532-a133-4075-96b3-1833f2889d8b)
 
 ![image](https://github.com/user-attachments/assets/860a2de6-5b57-426f-9e58-89b4afb22f9a)
 
