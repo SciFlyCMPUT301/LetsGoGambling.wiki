@@ -28,15 +28,8 @@
 | Retrieve and manage the user's events   | Facility
 | Set and manage the current user's roles and permissions for the app| Event |
 ||Profile
-|Handle geolocation updates for the current user|Location
+|Handle geolocation updates for the current user||
 
-
-Location
-| Responsibility                                             | Collaborators |
-| ---------------------------------------------------------- | ------------- |
-| define longitude, latitude, address    |User
-|   | Facility
-| | Event         |
 
 
 **Facility(one to one to organizer)** 
@@ -52,32 +45,33 @@ Location
 | define day month year |Event|
 
 
-waitinglist 
+**waitinglist**
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | keep track of the "waiting list" stage|Event|
 |keep track of signed up list, accepted list|User|
 |and also the canceled list, waiting list's user IDs|Notification
-| draw the lottery winners and replacement|Facility|
+| draw the lottery winners and replacement|OragnizerMenuFragment|
 |define the maximum participant||
 
 
-OrganizerMenuFragment 
+**OrganizerMenuFragment**
 | Responsibility | Collaborators |
 | ---------------| ------------- |
-| navigate to the 4 list fragment|Event|
+|navigate to the 4 list fragment|Event|
 |allow organizers to draw the winners|User|
 |allow organizers to draw replacement|Notification
 |should also allow user to send notification|Facility|
-||waitinglist|
+|upload/update posters of the event |waitinglist|
+|generate the QR code|QR code|
 
 
-Notification (haven't implemented) 
+**Notification**
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 | Notification Delivery: send notification to entrants                                                         |Entrant  |
 | Opt-Out Management: Allow entrants to opt out of receiving notifications                                     |Event    |
-| Notification Types: Handle different types of notifications (selection results, event updates, cancellations)|Organizer|
+| Notification Types: Handle different types of notifications (selection results, event updates, cancellations)|OrganizerMenu Fragment|
 | Sending notifications on behalf of organizers and admin| |
 
 
@@ -87,17 +81,19 @@ Notification (haven't implemented)
 | ---------------| ------------- |
 | generate QR code, hash generation |QRcodeGenrator|
 | show the result of QR code | Event|
+||Oragnizer|
 
 
-Profile 
+**Profile**
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 |Store entrant's personal details (name, email, phone number)|User|
-|Manage notification preferences for the entrant|Notification 
+|Manage notification, geolocation preferences for the entrant|Notification 
 |Provide methods to retrieve and update profile details|Event
 
 
-Login
+
+**Login**
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 |Display the login screen and manage the initial user login process|User|
@@ -105,18 +101,19 @@ Login
 |Navigate to the appropriate fragment based on user status and QR code scan||
 
 
-Event 
+**Event **
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 |allow organizer to create event with event details|User|
 |Display a list of event, allow user to join and leave specific event|waitinglist| 
-|display QR code, poster |QR code|
+|display QR code, upload custom poster, generate default poster |QR code|
+|update user roles, from entrant to organizer| Organizer|
 
 
 **Admin**
 | Responsibility | Collaborators |
 | ---------------| ------------- |
 |Delete and edit event, facility, images, users detail|Event
-||Facility
+|Browse the event, facility, images, user details|Facility
 ||User, User Manager
 ||QRcode
