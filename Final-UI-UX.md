@@ -1,13 +1,9 @@
 Complete UI/UX:
 
-![SciFly (2)](https://github.com/user-attachments/assets/494e7e52-99f8-4ed6-b089-57e0950cfc8b)
 
+![image](https://github.com/user-attachments/assets/ba2a5036-636e-4eb3-b0cc-2569d76668c9)
+![image](https://github.com/user-attachments/assets/860a2de6-5b57-426f-9e58-89b4afb22f9a)
 
-<img width="917" alt="Screenshot 2024-11-08 at 12 30 13 PM" src="https://github.com/user-attachments/assets/7c191000-25a1-4b3c-af96-fa31dd26bc20">
-
-
-**NEW USER**
-![SciFly (1)](https://github.com/user-attachments/assets/b347d558-239a-42cc-8f6b-b80e488a8a1f)
 
 1. **New Device**: Welcomes new users and prompts profile creation if the device ID is unrecognized.
 2. **Profile Creation**: Users can add a profile picture and enter personal information (name, email, optional phone number).
@@ -28,7 +24,7 @@ Complete UI/UX:
 
 **ORGANIZER VIEW**
 
-![SciFly (1)](https://github.com/user-attachments/assets/db04c47e-2a91-4412-b9d3-4b99f81a534f)
+![image](https://github.com/user-attachments/assets/fc2e6382-3c82-49fa-aa95-3b0feb37640a)
 
 The storyboard illustrates the organizer's view of an Event Lottery System application, showing different functionalities accessible from the main organizer screen. Here’s a breakdown:
 
@@ -120,7 +116,7 @@ The screens are connected with arrows indicating navigation paths and functional
 
 **Admin View Flow:**
 
-![SciFly](https://github.com/user-attachments/assets/eb0bdf73-7963-4bfb-aa09-a23eee32727d)
+![image](https://github.com/user-attachments/assets/daa2190c-3e8b-4039-8413-5551ac69379f)
 
 1. **Admin Profile Screen**:
    - This is the main dashboard for administrators, displaying the username at the top.
