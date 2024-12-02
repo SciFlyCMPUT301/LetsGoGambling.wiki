@@ -1,6 +1,17 @@
 ### Meeting Notes
 
 ---
+#### **November 27th Meeting**
+
+**Topics Discussed:**
+- **Updating UI**: Getting our in app UI to look more like our mockups
+- **Notifications**: Getting notifications to show up in app and link to the event
+- **Maps**: Showing where users are on the map
+
+**Resolutions:**
+1. Some notification user stories are not fulfilled yet, need to be done
+2. Maps are complete
+
 
 #### **November 4th Meeting**
 
@@ -105,4 +116,5 @@
 
 **Questions for the TA**:  
 - How do we integrate the QR code on the event poster? Should this be handled during upload, or in an external program afterward? How do we store and allow the user to download it?
+
 
