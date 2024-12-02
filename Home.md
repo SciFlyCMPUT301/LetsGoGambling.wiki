@@ -7,7 +7,7 @@ Welcome to the LetsGoGambling wiki!
 [Updated UI/UX](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/Updated-UI-UX)
 
 [UML Diagram](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/UML-diagram-page)
-[updated CRC part4] (https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/New-CRC-Card)
+[updated CRC part4](https://github.com/SciFlyCMPUT301/LetsGoGambling/wiki/New-CRC-Card)
 
 # Meeting Notes
 
