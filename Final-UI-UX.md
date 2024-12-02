@@ -1,9 +1,7 @@
 Complete UI/UX:
 
 
-![image](https://github.com/user-attachments/assets/ba2a5036-636e-4eb3-b0cc-2569d76668c9)
 ![image](https://github.com/user-attachments/assets/860a2de6-5b57-426f-9e58-89b4afb22f9a)
-
 
 1. **New Device**: Welcomes new users and prompts profile creation if the device ID is unrecognized.
 2. **Profile Creation**: Users can add a profile picture and enter personal information (name, email, optional phone number).
