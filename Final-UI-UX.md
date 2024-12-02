@@ -4,22 +4,36 @@ Complete UI/UX:
 
 ![image](https://github.com/user-attachments/assets/860a2de6-5b57-426f-9e58-89b4afb22f9a)
 
-1. **New Device**: Welcomes new users and prompts profile creation if the device ID is unrecognized.
-2. **Profile Creation**: Users can add a profile picture and enter personal information (name, email, optional phone number).
-3. **Home Page**: Allows navigation to Event Creation, Events, Notifications, and Profile sections.
-4. **Profile Editing**: Users can view and edit profile details, including notification settings.
-5. **Options**: Users can save, delete, or cancel changes in the profile editing view.
+1. Initial Mode Selection Page :
 
-1. **Home Page**: Contains buttons to navigate to key sections: Event Creation, Events, Notifications, and Profile. Each button leads to a corresponding page.
+* The first screen offers two modes:
+* > "Test Mode": Possibly for app testing or debugging purposes.
+* > "Normal": For standard app usage.
 
-2. **Event Creation Page**: Allows users to create a new event by entering details like description, image URL, location, max participants, and waiting list limit. A "Create Event" button submits the event.
+* Flow:
+* > If the device is not recognized, the user is directed to the "Welcome to EVENTO!" screen (Sign-Up screen).
+* > If the device is recognized, the user is taken to the "Welcome back, {username}" screen.
 
-3. **Events Page**: Displays a list of events, each with a brief description. There’s an "Add" button at the bottom, likely for adding new events or performing another action related to events.
+2. Sign-Up Page:
+* Flow: Clicking Sign Up transitions the user to the next screen for entering details.
 
-4. **Notifications Page**: Shows notifications for the user. If no notifications are available, a message is displayed with an option to go back to the home page.
+3. User Information Input Page:
 
-5. **User Profile Page**: Similar to the profile creation view, this page lets users view and edit their profile, upload or remove a photo, and edit information like name, email, and phone.
+* "Please put in your information" prompts user to fill out the following:
+* Form Fields:
+ >*  * Profile photo upload option (not visually represented but mentioned in the text).
+ > * * Full name field.
+ > * * Email field.
+ > * * Phone number field.
+ > * * Toggle for Notifications.
 
+* Button: "Sign In" to complete registration.
+* Flow: After submitting the form, the user is directed to the User Start Page.
+
+4. Returning User Page
+
+* Displays a personalized message: "Welcome back, {username}!"
+* Flow: From this screen, the user moves to the User Start Page (home/dashboard).
 
 **ORGANIZER VIEW**
 
