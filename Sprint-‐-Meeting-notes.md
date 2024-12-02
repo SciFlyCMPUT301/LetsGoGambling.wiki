@@ -11,7 +11,7 @@
 **Resolutions:**
 1. Some notification user stories are not fulfilled yet, need to be done
 2. Maps are complete
-
+---
 
 #### **November 4th Meeting**
 
